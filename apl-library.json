@@ -1,20 +1,20 @@
 {
-  "name": "aioresponses",
-  "package": "aioresponses",
-  "version": "1.0.0",
-  "title": "مكتبة aioresponses — مكتبة aioresponses للغة APL للغة APL",
-  "description": "مكتبة aioresponses للغة APL. كلمات عربية للغة APL تلف حزمة aioresponses.",
-  "entry": "aioresponses_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioresponses"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioresponses"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioresponses"
+ "name": "aioresponses",
+ "package": "aioresponses",
+ "version": "1.0.0",
+ "title": "مكتبة aioresponses للغة APL",
+ "description": "مكتبة aioresponses للغة APL. كلمات عربية للغة APL تلف حزمة aioresponses.",
+ "entry": "aioresponses_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioresponses"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioresponses"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioresponses"
 }
