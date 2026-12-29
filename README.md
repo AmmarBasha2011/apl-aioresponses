@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة aioresponses للغة APL
 
 مكتبة aioresponses للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aioresponses`.
